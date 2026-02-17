@@ -10,11 +10,11 @@ The Autonomous Research Agent is an advanced AI system designed to overcome the 
 
 If the agent detects that internal documents (PDFs) are insufficient to answer a query, it autonomously switches to Web Search (via Tavily API) to fetch up-to-date external information. This **Hybrid Search** approach ensures:
 
-- ✅ High accuracy and relevance
-- ✅ Reduced hallucinations
-- ✅ Comprehensive answers from multiple sources
-- ✅ Intelligent fallback mechanisms
-- ✅ Real-time decision making
+-  High accuracy and relevance
+-  Reduced hallucinations
+-  Comprehensive answers from multiple sources
+-  Intelligent fallback mechanisms
+-  Real-time decision making
 
 ---
 
@@ -462,11 +462,11 @@ The Autonomous Research Agent represents a significant advancement in RAG techno
 
 ### Key Achievements
 
-- ✅ **Hybrid intelligence**: Seamlessly combines internal and external knowledge sources
-- ✅ **Hallucination-aware**: LLM-as-Judge prevents generation from poor context
-- ✅ **Self-correcting**: Cyclic workflows enable intelligent decision-making
-- ✅ **Transparent**: Real-time UI shows reasoning and source selection
-- ✅ **Production-ready**: Scalable, secure, and monitorable architecture
+-  **Hybrid intelligence**: Seamlessly combines internal and external knowledge sources
+-  **Hallucination-aware**: LLM-as-Judge prevents generation from poor context
+-  **Self-correcting**: Cyclic workflows enable intelligent decision-making
+-  **Transparent**: Real-time UI shows reasoning and source selection
+-  **Production-ready**: Scalable, secure, and monitorable architecture
 
 ### Vision
 
